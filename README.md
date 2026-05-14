@@ -23,9 +23,12 @@ This list collects skills that are well-scoped, well-tested, and worth recommend
 
 ## Official Collections
 
-- *Add the first entry here.*
+- [Anthropic Skills](https://github.com/anthropics/skills) - Public repository of first-party Agent Skills from Anthropic.
 
 ## Engineering
+
+- [Planning With Files](https://github.com/OthmanAdi/planning-with-files) - Manus-style persistent markdown planning for long-running multi-step tasks in Claude Code.
+- [Production Engineering Skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills covering refactoring, review, testing, and tooling for AI coding agents.
 
 ### Code Review
 
@@ -41,15 +44,17 @@ This list collects skills that are well-scoped, well-tested, and worth recommend
 
 ### Build & Tooling
 
-- *Add the first entry here.*
+- [Core Data Skill](https://github.com/AvdLee/Core-Data-Agent-Skill) - Apple Core Data guidance — data modeling, fetch requests, and performance patterns.
+- [Jetpack Compose Skill](https://github.com/aldefy/compose-skill) - Android Jetpack Compose coding guidance grounded in actual androidx source.
+- [Microsoft & Azure Agent Skills](https://github.com/MicrosoftDocs/Agent-Skills) - Curated skills for Microsoft and Azure platforms with structured documentation grounding.
 
 ## DevOps & Infrastructure
 
-- *Add the first entry here.*
+- [Inngest Skills](https://github.com/inngest/inngest-skills) - Agent Skills for building durable workflows with Inngest.
 
 ## Documentation
 
-- *Add the first entry here.*
+- [drawio Skill](https://github.com/Agents365-ai/drawio-skill) - Generate professional diagrams (drawio / diagrams.net) from natural-language descriptions.
 
 ## Product & Design
 
@@ -57,11 +62,11 @@ This list collects skills that are well-scoped, well-tested, and worth recommend
 
 ## Data & Analytics
 
-- *Add the first entry here.*
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Ready-to-use skills for research, science, engineering analysis, and finance workflows.
 
 ## Security
 
-- *Add the first entry here.*
+- [CTF Skills](https://github.com/ljagiello/ctf-skills) - Skills for capture-the-flag challenges — web exploitation, binary pwn, crypto, reverse engineering.
 
 ## Marketing & Content
 
@@ -81,9 +86,11 @@ This list collects skills that are well-scoped, well-tested, and worth recommend
 
 ## Related
 
-- [Awesome](https://github.com/sindresorhus/awesome) — Awesome lists about all kinds of interesting topics.
-- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) — Tools and integrations for Claude Code.
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Servers for the Model Context Protocol.
+- [Awesome](https://github.com/sindresorhus/awesome) - Awesome lists about all kinds of interesting topics.
+- [Awesome Agent Skills (VoltAgent)](https://github.com/VoltAgent/awesome-agent-skills) - Curated collection of 1000+ agent skills across Claude Code, Codex, Gemini CLI, and Cursor.
+- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) - Tools, hooks, slash-commands, and skills for Claude Code.
+- [Awesome Claude Skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) - Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Servers for the Model Context Protocol.
 
 ## Contributing
 
