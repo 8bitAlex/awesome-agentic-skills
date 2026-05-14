@@ -6,6 +6,22 @@ An **Agent Skill** is a small folder containing a `SKILL.md` (Markdown instructi
 
 This list collects skills that are well-scoped, well-tested, and worth recommending — not every skill in the wild.
 
+## Quick install
+
+A bundled [`install.sh`](install.sh) clones every skill listed below and installs them into the three major Agent-Skills-compatible runtimes:
+
+```bash
+git clone https://github.com/8bitAlex/awesome-agentic-skills
+cd awesome-agentic-skills
+./install.sh                 # all three: Claude Code + Cursor + Codex CLI, symlinked
+./install.sh --claude        # one harness at a time
+./install.sh --copy          # full copies instead of symlinks
+./install.sh --dry-run       # preview without changing anything
+./install.sh --clean         # remove every skill the script installed
+```
+
+Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/` (Codex). Each installed folder gets a marker file so `--clean` only removes what the script put there — anything you placed manually is untouched.
+
 ## Contents
 
 - [Official Collections](#official-collections)
