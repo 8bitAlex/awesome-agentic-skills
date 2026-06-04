@@ -86,7 +86,7 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 
 ## Marketing & Content
 
-- *Add the first entry here.*
+- [Sequenzy Email Marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing) - Operate email campaigns, subscribers, segments, lifecycle sequences, transactional email, and stats from Claude Code, Codex, and Hermes.
 
 ## Creative
 
