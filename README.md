@@ -48,15 +48,15 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 
 ### Code Review
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ### Refactoring
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ### Testing
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ### Build & Tooling
 
@@ -74,7 +74,7 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 
 ## Product & Design
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ## Data & Analytics
 
@@ -86,19 +86,19 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 
 ## Marketing & Content
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ## Creative
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ## Tutorials & Guides
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ## Tooling for Skill Authors
 
-- *Add the first entry here.*
+- [gtm-skills](https://github.com/LeadMagic/gtm-skills/) - 189+ open-source GTM playbooks for AI agents across marketing, sales, customer success, and revenue operations across 26 categories. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.
 
 ## Related
 
