@@ -148,7 +148,10 @@ command -v git >/dev/null || die "git not found"
 ensure_dir "$CACHE_DIR"
 for t in "${TARGETS[@]}"; do ensure_dir "${t##*|}"; done
 
-mapfile -t REPOS < <(extract_repos)
+REPOS=()
+while IFS= read -r repo_url; do
+  REPOS+=("$repo_url")
+done < <(extract_repos)
 [[ ${#REPOS[@]} -gt 0 ]] || die "no skill repos found in README.md"
 
 note "found ${#REPOS[@]} skill repo(s) in README"

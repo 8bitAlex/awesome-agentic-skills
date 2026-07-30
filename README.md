@@ -79,6 +79,9 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 ## Data & Analytics
 
 - [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Ready-to-use skills for research, science, engineering analysis, and finance workflows.
+- [Xquik X Data](https://github.com/Xquik-dev/x-twitter-scraper/tree/master/skills/x-twitter-scraper) - Runs X/Twitter search, extraction, monitoring, webhooks, and confirmation-gated actions through Xquik.
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ## Security
 
