@@ -43,6 +43,7 @@ Skills land in `~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`
 
 ## Engineering
 
+- [Golang Curated Agent Skills](https://github.com/matdev83/golang-curated-agent-skills) - Portable Go workflows for agents covering concurrency, testing, error handling, gRPC, and idiomatic style across 44 curated skills.
 - [Planning With Files](https://github.com/OthmanAdi/planning-with-files) - Manus-style persistent markdown planning for long-running multi-step tasks in Claude Code.
 - [Production Engineering Skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills covering refactoring, review, testing, and tooling for AI coding agents.
 
